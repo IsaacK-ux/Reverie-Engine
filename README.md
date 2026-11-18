@@ -92,6 +92,11 @@ Software developer, Zambia
 C++ · Python · Rust · JavaScript · PHP
 GitHub: [@IsaacK-ux](https://github.com/IsaacK-ux)
 
+## Images
+<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-26-31" src="https://github.com/user-attachments/assets/ce291c98-a0de-4009-a38e-cdb8b70cbccf" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-25-51" src="https://github.com/user-attachments/assets/3fd5d5b9-0958-4a53-8499-2695cfddfb8b" />
+
 ## License
 
 All rights reserved. This code is shared for review purposes only and may not be copied, modified, or redistributed without permission.
