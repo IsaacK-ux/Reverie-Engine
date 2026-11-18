@@ -23,11 +23,9 @@ I'm building it to learn how modern renderers and game engines work at a low lev
 
 ## Renders
 
-<!-- Replace these with your own images once uploaded:
-| Scene 1 | Scene 2 |
-|---------|---------|
-| ![](images/render1.png) | ![](images/render2.png) |
--->
+<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-26-31" src="https://github.com/user-attachments/assets/ce291c98-a0de-4009-a38e-cdb8b70cbccf" />
+
+<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-25-51" src="https://github.com/user-attachments/assets/3fd5d5b9-0958-4a53-8499-2695cfddfb8b" />
 
 ## How it works
 
@@ -91,11 +89,6 @@ Large models, textures, and HDR environment maps are not included because of the
 Software developer, Zambia
 C++ · Python · Rust · JavaScript · PHP
 GitHub: [@IsaacK-ux](https://github.com/IsaacK-ux)
-
-## Images
-<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-26-31" src="https://github.com/user-attachments/assets/ce291c98-a0de-4009-a38e-cdb8b70cbccf" />
-
-<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-25-51" src="https://github.com/user-attachments/assets/3fd5d5b9-0958-4a53-8499-2695cfddfb8b" />
 
 ## License
 
