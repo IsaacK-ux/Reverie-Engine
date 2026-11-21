@@ -25,7 +25,8 @@ I'm building it to learn how modern renderers and game engines work at a low lev
 
 <img width="1366" height="768" alt="Screenshot from 2026-11-18 16-26-31" src="https://github.com/user-attachments/assets/ce291c98-a0de-4009-a38e-cdb8b70cbccf" />
 
-<img width="1366" height="768" alt="Screenshot from 2026-11-18 16-25-51" src="https://github.com/user-attachments/assets/3fd5d5b9-0958-4a53-8499-2695cfddfb8b" />
+<img width="1366" height="768" alt="Screenshot from 2026-11-20 13-37-57" src="https://github.com/user-attachments/assets/d45d523d-a961-4083-a9b5-ae624b79261b" />
+
 
 ## How it works
 
